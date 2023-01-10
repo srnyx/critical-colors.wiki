@@ -1,7 +1,7 @@
 [Website]: https://srnyx.xyz
 [Modrinth]: https://modrinth.com/plugin/critical-colors
-[Polymart]: https://polymart.org/resource/####
-[Spigot]: https://spigotmc.org/resources/######
+[Polymart]: https://polymart.org/resource/3328
+[Spigot]: https://spigotmc.org/resources/107312
 [Bukkit]: https://dev.bukkit.org/projects/critical-colors
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
